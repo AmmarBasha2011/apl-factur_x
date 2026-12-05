@@ -1,0 +1,20 @@
+{
+  "name": "factur_x",
+  "package": "factur-x",
+  "version": "1.0.0",
+  "title": "مكتبة factur_x — مكتبة facturx للغة APL للغة APL",
+  "description": "مكتبة facturx للغة APL. كلمات عربية للغة APL تلف حزمة facturx.",
+  "entry": "factur_x_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "factur-x"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "factur_x"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-factur_x"
+}
